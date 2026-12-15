@@ -1,22 +1,35 @@
-# 🔗 Singly Linked List Implementation
+# Linked List
 
-A foundational C++ project implementing a dynamic **Singly Linked List**. This repository focuses on manual memory allocation, pointer manipulation, and dynamic node chaining.
+## Concept
 
----
+A **Linked List** is a linear data structure made of nodes. Each node stores a value and a pointer (link) to the next node. Unlike arrays, linked-list nodes do not have to be stored next to each other in memory.
 
-## **⚙️ Features & Operations**
+The list starts at a pointer called `head`. In a singly linked list, each node points to the next node, and the last node points to `nullptr`.
 
-### **Implemented:**
-* `insertAtHead()` / `insertAtTail()` - Adding nodes dynamically.
-* `deleteNode()` - Safely freeing memory pointers.
-* `display()` - Traversing and printing the list.
+## Main Components
 
-### **⏳ In Progress / Under Development:**
-* **`getElementByIndex()` / Indexing Support:** Currently implementing dynamic linear traversal ($O(n)$ time complexity) to access elements by their position, bringing array-like indexing features to the sequential list.
+- **Node:** Stores data and a pointer to the next node.
+- **Head:** Points to the first node.
+- **Traversal:** Visiting nodes by following their links.
 
----
+## Time Complexity
 
-## **Credits & License**
+For a singly linked list:
 
-* Developed by **Zyad Ahmed**.
-* Open-source and available under the [MIT License](LICENSE).
+| Operation | Complexity |
+|---|---|
+| Access by index | O(n) |
+| Search | O(n) |
+| Insert at head | O(1) |
+| Insert at tail | O(n), or O(1) if a tail pointer is maintained |
+| Delete head | O(1) |
+
+## Common Uses
+
+- Implementing stacks and queues.
+- Managing sequences with frequent insertions and deletions.
+- Representing adjacency lists in graphs.
+
+## Repository Note
+
+This folder currently contains the concept guide only. A Linked List source implementation has not been added yet.
