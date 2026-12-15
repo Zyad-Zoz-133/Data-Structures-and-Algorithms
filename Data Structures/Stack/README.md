@@ -1,12 +1,34 @@
-# 📚 Stack Data Structure (LIFO)
+# Stack
 
-A clean C++ implementation of the **Stack** data structure based on the Last-In-First-Out (LIFO) principle. Built using arrays/pointers to practice strict element tracking.
+## Concept
 
-## **⚙️ Core Operations Included**
-* `push()` - Insert an element to the top.
-* `pop()` - Remove the top element safely.
-* `peek()` / `top()` - View the top element without removing it.
+A **Stack** is a linear data structure that follows the **Last In, First Out (LIFO)** principle. The last element added is the first one removed.
 
-## **Credits & License**
-* Developed by **Zyad Ahmed**.
-* Open-source under the MIT License.
+Think of a stack of plates: you add and remove plates from the top.
+
+## Main Operations
+
+- `push(value)`: Adds an element to the top.
+- `pop()`: Removes the top element.
+- `top()` / `peek()`: Reads the top element without removing it.
+- `isEmpty()`: Checks whether the stack is empty.
+
+## Time Complexity
+
+| Operation | Complexity |
+|---|---|
+| Push | O(1) |
+| Pop | O(1) |
+| Top / Peek | O(1) |
+
+## Common Uses
+
+- Function calls and recursion.
+- Undo and redo features.
+- Checking balanced parentheses.
+- Depth-First Search (DFS).
+
+## Implementation
+
+- Language: C++
+- File: `stack.cpp`
